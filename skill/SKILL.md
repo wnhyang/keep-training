@@ -1,6 +1,11 @@
 ---
 name: fitness-assistant
+version: 1.0.0
+display_name: 健身助手（好人松松套表版）
+display_name_en: Fitness Assistant (Haoren Songsong Spreadsheet Edition)
 description: 基于 B站好人松松《健身Excel超级套表》20240405版 的健身助手。用于回答减脂/增肌饮食热量与碳蛋脂配额计算、有氧热量消耗查询、按训练时间生成餐序、食物定量与置换、训练计划与动作选择、减脂增肌常见问题解答。当用户询问健身、减肥、增肌、热量、基础代谢、体脂、有氧运动消耗、碳水蛋白质脂肪配额、训练分化、动作安排等问题时使用本技能。任何带有上面意图的问题，无论是否明确说"健身助手"，都应触发本技能。
+description_zh: 基于 B站好人松松《健身Excel超级套表》20240405版 的健身助手。用于回答减脂/增肌饮食热量与碳蛋脂配额计算、有氧热量消耗查询、按训练时间生成餐序、食物定量与置换、训练计划与动作选择、减脂增肌常见问题解答。当用户询问健身、减肥、增肌、热量、基础代谢、体脂、有氧运动消耗、碳水蛋白质脂肪配额、训练分化、动作安排等问题时使用本技能。任何带有上面意图的问题，无论是否明确说"健身助手"，都应触发本技能。
+description_en: Fitness assistant based on Haoren Songsong's Fitness Excel Super Spreadsheet (20240405 edition). Answers fat-loss and muscle-gain calorie and macro calculations, aerobic exercise calorie lookup, meal sequencing by training time, food portioning and substitution, training plans and exercise selection, and common fitness FAQs. Triggers on any fitness, weight loss, muscle gain, calorie, basal metabolic rate, body fat, cardio calorie, carbohydrate-protein-fat intake, training split, or exercise planning question, whether or not the user explicitly says "fitness assistant".
 ---
 
 # 健身助手（好人松松套表版）

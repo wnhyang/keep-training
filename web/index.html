@@ -92,9 +92,9 @@ input:focus,select:focus{border-color:var(--primary);box-shadow:0 0 0 3px var(--
 .tbl-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:10px}
 table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap}
 th{background:var(--surface-2);padding:10px 12px;text-align:left;font-weight:600;color:var(--text-2);position:sticky;top:0;font-size:12px}
-td{padding:9px 12px;border-top:1px solid var(--border)}
+td{padding:9px 12px;border-top:1px solid var(--border);text-align:left}
 tr:hover td{background:#fafbfd}
-td.num{text-align:right;font-variant-numeric:tabular-nums}
+th.num,td.num{font-variant-numeric:tabular-nums}
 .tag{display:inline-block;padding:2px 8px;border-radius:5px;font-size:11px;font-weight:600}
 .tag.b{background:var(--primary-soft);color:var(--primary)}
 .tag.g{background:var(--green-soft);color:var(--green)}
@@ -464,7 +464,7 @@ footer{text-align:center;padding:24px 0 40px;color:var(--muted);font-size:12px;b
           <option value="1.9">非常活跃（体力工作/双练）</option>
         </select></div>
       </div>
-      <div class="tbl-wrap"><table class="formula-table" id="f_table"><thead><tr><th>公式</th><th class="num">基础代谢 BMR</th><th class="num">每日总消耗 TDEE</th><th>说明</th></tr></thead><tbody></tbody></table></div>
+      <div class="tbl-wrap"><table class="formula-table" id="formula_table"><thead><tr><th>公式</th><th class="num">基础代谢 BMR</th><th class="num">每日总消耗 TDEE</th><th>说明</th></tr></thead><tbody></tbody></table></div>
       <div class="note" id="f_note"></div>
     </div>
   </div>
@@ -960,7 +960,7 @@ function render1RM(){
 }
 
 function renderFormulas(){
-  const tb = $('#f_table tbody'), note = $('#f_note');
+  const tb = $('#formula_table tbody'), note = $('#f_note');
   if(!STATE){ tb.innerHTML=''; note.textContent=''; return; }
   const {gender,h,w,age} = STATE;
   const bf = Math.min(60, Math.max(3, +$('#f_bf').value || (gender==='m'?15:25)));
